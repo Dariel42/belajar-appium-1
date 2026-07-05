@@ -1,0 +1,15 @@
+# Mengabaikan folder dependencies (misal untuk Node.js)
+node_modules/
+
+# Mengabaikan file sistem macOS
+.DS_Store
+
+# Mengabaikan file build/hasil kompilasi
+dist/
+build/
+
+# Mengabaikan file environment yang berisi password/API key rahasia (SANGAT PENTING!)
+.env
+
+# Mengabaikan semua file dengan ekstensi tertentu (misal log)
+*.log
